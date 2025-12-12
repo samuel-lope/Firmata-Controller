@@ -1,0 +1,7 @@
+{
+  "name": "Arduino Modern Controller",
+  "description": "A Web Serial based interface for controlling Arduino boards using the Firmata protocol with a modern Cyber-Tech aesthetic.",
+  "requestFramePermissions": [
+    "serial"
+  ]
+}
